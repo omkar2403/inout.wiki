@@ -5,9 +5,13 @@ In the LAN pdf generator is not working. PDF generator are using the directory "
 Open terminal in inout directory and type following commands.
 
 `sudo su`
+
 [Enter Password]
+
 `chmod 777 -R cache`
+
 `chmod 777 pdfexport.php`
+
 `exit`
 
 And you are ready to rock and roll.
