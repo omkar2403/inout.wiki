@@ -1,4 +1,4 @@
-# PDF Is not working on some systems
+### PDF Is not working on some systems
 
 In the LAN pdf generator is not working. PDF generator are using the directory "cache" present in the "inout" directory. This directory should have full access/permission. Follow the steps to give permission.
 
