@@ -14,6 +14,6 @@ Open terminal in inout directory and type following commands.
 
 `exit`
 
-And you are ready to rock and roll.
+And you are ready to Rock and Roll.
 
 Have a good day.
