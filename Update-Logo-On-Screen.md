@@ -1,7 +1,7 @@
 ## Update Your College Institution Logo on Display Screen
 
 There are two logos by default on the left & the right side of the display interface.
-If want to update your own logo follow the steps.
+If you want to update your own logo follow the steps.
 
 Note : Logo should be in square size.
 
