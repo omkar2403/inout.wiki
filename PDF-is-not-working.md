@@ -8,7 +8,7 @@ Open terminal in inout directory and type following commands.
 
 [Enter Password]
 
-`chmod 777 -R cache`
+`chmod 765 -R cache`
 
 `chmod 777 pdfexport.php`
 
