@@ -5,7 +5,7 @@ After installation using any method, When user run this URL (http://localhost/in
 
 ### Solution:
 
-The problem is with file permission. Change the file permission and it'll work fine.
+The problem is with php. It works on php 5.6 so you have to switch php 7 to php 5.6
 
 Execute the following command in terminal.
 
@@ -13,18 +13,11 @@ Execute the following command in terminal.
 
 [Enter Password]
 
-`cd /usr/share/koha/opac/htdocs/`
+`sudo a2dismod php7.0`
 
-`chmod -R 765 inout`
+`sudo a2enmod php5.6`
 
-
-Then Reset the file permission for PDF files by entering following commands.[Optional]
-
-`cd /inout/`
-
-`chmod -R 766 cache/`
-
-`chmod 777 pdfexport.php`
+`sudo service apache2 restart`
 
 Thats all.
 
