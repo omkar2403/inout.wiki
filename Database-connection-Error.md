@@ -1,4 +1,6 @@
-# Database connection error like couldn't connect as root@localhost using password 'Yes'
+# Database connection error
+
+> Not connected: Access denied for user 'root'@'localhost' (using password: YES)
 
 ## Cause
 This is issue occurring because of user restriction for root.
