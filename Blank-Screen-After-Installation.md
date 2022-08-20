@@ -13,9 +13,11 @@ Execute the following command in terminal.
 
 [Enter Password]
 
-`sudo a2dismod php7.0`
+`sudo a2dismod php8.0`
 
-`sudo a2enmod php5.6`
+*In above command php8.0 is your active php version. it can be 8.1, 8.2 or 8.3 please make sure this version by entering command php -v.
+
+`sudo a2enmod php7.4`
 
 `sudo service apache2 restart`
 
